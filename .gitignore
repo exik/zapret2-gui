@@ -37,3 +37,11 @@ desktop.ini
 # --- Editors ---
 .vscode/
 .idea/
+
+*.bat
+/bin/
+/lists/
+/lua/
+/utils/
+/.service/
+/.github/
