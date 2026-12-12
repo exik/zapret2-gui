@@ -1,0 +1,50 @@
+[package]
+name = "zapret2-gui"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.83"
+description = "Lightweight Windows GUI for the zapret 2 DPI bypass engine"
+license = "MIT"
+
+[dependencies]
+dioxus = { version = "0.7.3", features = ["desktop"] }
+tokio = { version = "1", features = [
+    "rt-multi-thread",
+    "macros",
+    "process",
+    "time",
+    "sync",
+    "fs",
+    "net",
+] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", default-features = false, features = [
+    "json",
+    "rustls-tls",
+] }
+winreg = "0.56"
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_Globalization",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_Services",
+    "Win32_System_SystemInformation",
+    "Win32_System_Threading",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+] }
+anyhow = "1"
+tray-icon = "0.21"
+
+[build-dependencies]
+winres = "0.1"
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true
+codegen-units = 1

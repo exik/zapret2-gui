@@ -1,0 +1,39 @@
+# --- Rust / build artifacts ---
+/target/
+/build/
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.lib
+*.exp
+
+# --- Portable release archive ---
+*.zip
+
+# --- Runtime data and user settings ---
+/gui_data/
+settings.json
+last_test_results.json
+winws2.log
+*.log
+/utils/test results
+/utils/game_filter.enabled
+/utils/youtube_ws.enabled
+/lists/ipset-exclude-user.txt
+/lists/list-general-user.txt
+/lists/list-exclude-user.txt
+
+# --- Temporary files ---
+*.tmp
+*.temp
+*.partial
+*.swp
+*~
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Editors ---
+.vscode/
+.idea/
