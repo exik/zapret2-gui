@@ -33,7 +33,8 @@
 3. Скопируйте `zapret2-gui.exe` и `WebView2Loader.dll` в папку дистрибутива Flowseal — туда, где находятся `bin/`, `lists/`, `lua/`, `utils/` и `general*.bat`. Можно просто распаковать `zapret2-gui.zip` в эту папку.
 4. Запустите `zapret2-gui.exe`
 
-> **Важно:** `zapret2-gui.exe` и `WebView2Loader.dll` должны лежать рядом друг с другом. DLL необходима GNU-сборке для запуска WebView2.
+> > [!IMPORTANT]
+> `zapret2-gui.exe` и `WebView2Loader.dll` должны лежать рядом друг с другом. DLL необходима GNU-сборке для запуска WebView2.
 
 Если Windows SmartScreen покажет предупреждение, нажмите «Подробнее» → «Выполнить в любом случае». WinDivert, который использует Zapret, некоторые антивирусы могут помечать как рискованный инструмент — это особенность самого WinDivert, а не GUI.
 
