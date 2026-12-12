@@ -1,6 +1,6 @@
-<img width="915" height="629" alt="Screenshot_3" src="https://github.com/user-attachments/assets/5609b78c-8897-49e0-a6f0-630c23ef58eb" />
-<img width="915" height="628" alt="Screenshot_2" src="https://github.com/user-attachments/assets/6df1478b-f0a6-4734-84ff-2513304b75eb" />
 <img width="914" height="630" alt="Screenshot_1" src="https://github.com/user-attachments/assets/a5dddc8d-b9f0-4a94-bead-6a8435d440bb" />
+<img width="915" height="628" alt="Screenshot_2" src="https://github.com/user-attachments/assets/6df1478b-f0a6-4734-84ff-2513304b75eb" />
+<img width="915" height="629" alt="Screenshot_3" src="https://github.com/user-attachments/assets/5609b78c-8897-49e0-a6f0-630c23ef58eb" />
 # Zapret 2 GUI для Windows
 
 Нативный графический клиент на **Rust + Dioxus Desktop** для управления **Zapret 2** (`winws2.exe`) и пресетами **Flowseal 2.0.0** на Windows. Приложение работает поверх оригинального дистрибутива Flowseal: использует его `bin/`, `lists/`, `lua/`, `utils/` и файлы стратегий `general*.bat`, но избавляет от необходимости вручную запускать `.bat`-скрипты и редактировать служебные файлы.
